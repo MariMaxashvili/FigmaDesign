@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Design Grid Layout</title>
+  </head>
+  <body>
+    <main class="layout-grid">
+      <section class="hero layout-grid__item layout-grid__item--span-6">
+        <h1 class="hero__title">Discover<br />the power<br />of design</h1>
+        <p class="hero__description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faucibus in
+          libero risus semper habitant arcu eget. Et integer facilisi eget diam.
+          Lorem ipsum dolor
+        </p>
+      </section>
+
+      <div class="pill-group layout-grid__item layout-grid__item--span-6">
+        <div class="pill-card">
+          <img src="1.jpg" alt="" class="pill-card__image" />
+        </div>
+        <div class="pill-card">
+          <img src="2.jpg" alt="" class="pill-card__image" />
+        </div>
+      </div>
+
+      <div class="wide-card layout-grid__item layout-grid__item--span-6">
+        <button class="hero__button">Explore</button>
+        <img src="img1.jpg" alt="" class="wide-card__image" />
+      </div>
+
+      <section class="steps layout-grid__item layout-grid__item--span-6">
+        <div class="steps__divider"></div>
+
+        <article class="step-item">
+          <span class="step-item__number">01</span>
+          <p class="step-item__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faucibus in
+            libero risus
+          </p>
+        </article>
+
+        <article class="step-item">
+          <span class="step-item__number">02</span>
+          <p class="step-item__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faucibus in
+            libero risus
+          </p>
+        </article>
+        <article class="step-item">
+          <span class="step-item__number">03</span>
+          <p class="step-item__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Faucibus in
+            libero risus
+          </p>
+        </article>
+      </section>
+
+      <div class="feature-card layout-grid__item layout-grid__item--span-4">
+        <img src="img2.jpg" alt="" class="feature-card__image" />
+      </div>
+      <div class="feature-card layout-grid__item layout-grid__item--span-4">
+        <img src="img3.jpg" alt="" class="feature-card__image" />
+      </div>
+      <div class="feature-card layout-grid__item layout-grid__item--span-4">
+        <img src="img4.jpg" alt="" class="feature-card__image" />
+      </div>
+    </main>
+  </body>
+</html>
